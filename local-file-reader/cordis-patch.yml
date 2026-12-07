@@ -1,0 +1,3 @@
+- insert:
+    - id: file-reader
+      name: dsh-file-reader
