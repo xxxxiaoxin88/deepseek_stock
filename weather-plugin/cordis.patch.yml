@@ -1,0 +1,5 @@
+# 向 DSH profile 插入经过 Mock 测试的和风天气插件。
+# 插件入口由 package.json 指向构建后的 dist/index.js。
+- insert:
+    - id: weather-plugin
+      name: dsh-weather-plugin
