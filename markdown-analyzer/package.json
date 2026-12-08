@@ -1,0 +1,24 @@
+{
+  "name": "dsh-markdown-analyzer",
+  "version": "0.1.0",
+  "description": "Analyze Markdown notes for DSH, including title, code blocks, todos, and a summary.",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "markdown.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

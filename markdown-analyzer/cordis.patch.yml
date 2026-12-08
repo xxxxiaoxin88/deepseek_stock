@@ -1,0 +1,5 @@
+# 该组合包会向 DSH 插入一条插件配置。
+# 配置项名称必须与包名一致，profile 才能通过依赖解析加载插件入口。
+- insert:
+    - id: markdown-analyzer
+      name: dsh-markdown-analyzer
