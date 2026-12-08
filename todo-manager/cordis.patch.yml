@@ -1,0 +1,5 @@
+# 向 DSH profile 插入待办管理插件。
+# 配置项名称与包名一致，便于 profile 解析并加载插件入口。
+- insert:
+    - id: todo-manager
+      name: dsh-todo-manager

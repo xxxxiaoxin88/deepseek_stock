@@ -1,0 +1,25 @@
+{
+  "name": "dsh-todo-manager",
+  "version": "0.1.0",
+  "description": "Persistent and idempotent todo tools for DeepSeek Harness.",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "todo-service.js",
+    "todo-store.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
