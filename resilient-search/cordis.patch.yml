@@ -1,0 +1,5 @@
+# 向 DSH profile 插入带超时、重试和取消能力的搜索插件。
+# 配置项名称与包名一致，插件入口由 package.json 指向 dist/index.js。
+- insert:
+    - id: resilient-search
+      name: dsh-resilient-search
