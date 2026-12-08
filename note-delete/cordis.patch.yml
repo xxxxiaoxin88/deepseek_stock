@@ -1,0 +1,5 @@
+# 向 DSH profile 插入受权限保护的笔记删除插件。
+# 配置项名称与包名一致，便于 profile 解析并加载插件入口。
+- insert:
+    - id: note-delete
+      name: dsh-note-delete

@@ -1,0 +1,25 @@
+{
+  "name": "dsh-note-delete",
+  "version": "0.1.0",
+  "description": "Permission-checked Markdown note deletion for DeepSeek Harness.",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "delete-policy.js",
+    "audit-log.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
